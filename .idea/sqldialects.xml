@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/../../baidu/黑马在线/day07-app端文章搜索/资料/mongo数据脚本/leadnews-history.sql" dialect="MongoDB" />
+  </component>
+</project>

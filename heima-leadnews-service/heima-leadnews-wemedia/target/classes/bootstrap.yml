@@ -1,0 +1,17 @@
+server:
+  port: 51803
+spring:
+  application:
+    name: leadnews-wemedia
+  cloud:
+    nacos:
+      discovery:
+        server-addr: 192.168.67.128:8848
+        namespace: heimatoutiaodev
+      config:
+        server-addr: 192.168.67.128:8848
+        namespace: heimatoutiaodev
+        file-extension: yaml
+  redis:
+    host: 192.168.67.128
+    port: 6379
